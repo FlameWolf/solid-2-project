@@ -5,5 +5,5 @@
 			"destination": "/index.html"
 		}
 	],
-	"devCommand": "vite --port $PORT"
+	"devCommand": "vite --port $PORT --bypass-lock"
 }
