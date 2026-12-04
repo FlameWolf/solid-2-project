@@ -36,7 +36,10 @@ function createNotification(type: Notification["type"], message: string) {
 function deleteNotification(notification: Notification) {
 	clearTimeout(notification.removeTimer);
 	setStore(draft => {
-		draft.splice(store.indexOf(notification), 1);
+		const index = draft.findIndex(n => n.id === notification.id);
+		if (index !== -1) {
+			draft.splice(index, 1);
+		}
 	});
 }
 
